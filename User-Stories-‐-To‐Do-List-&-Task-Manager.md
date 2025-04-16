@@ -8,3 +8,14 @@
 | 6. Redirect Handling         | I want proper navigation between the pages of the web app.               | - Unauthorized access is redirected to the login page.<br>- After registration or login, users are redirected to the home page.                                          | 2                | Medium       |
 | 7. Logout Functionality      | I want to logout which ends my session.                                  | - Logout clears the token/session.<br>- Redirects to the login page.                                                                                                      | 2                | Medium       |
 | 8. Authentication Error Handling | I want clear, understandable error messages in registration and login.   | - Clear, understandable error messages are shown.<br>- Handles backend validation failures.                                                                               | 2                | High         |
+
+
+
+# 🧩 Epic: Task Management & Productivity Tools
+
+| **User Story**       | **Story**                                                                                   | **Acceptance Criteria**                                                                                   | **Story Points** | **Priority** |
+|----------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|------------------|--------------|
+| 9. Search Tasks       | I want to search my saved tasks by keywords and filters so that I can find them with ease. | - Search bar filters tasks.<br>- Search function is case-insensitive.                                      | 3                | High         |
+| 10. Filter by Status  | I want to filter tasks by status (e.g., Completed, In Progress) to highlight the necessary tasks. | - Filtered tasks are displayed.<br>- An “All” option is provided to view all tasks.                       | 3                | High         |
+| 11. View Task Status  | I want to be able to view task status easily.                                               | - Each task has a status label visible to the user.<br>- Tasks are clearly shown to be pending, in progress, or completed. | 2                | Medium       |
+| 12. Set Task Progress | I want to be able to update the progress of my tasks by marking them as done, in progress or any other relevant option. | - Edits are saved and displayed immediately.<br>- Edits are stored in the database.                       | 5                | High         |
