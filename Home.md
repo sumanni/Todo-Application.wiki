@@ -2,11 +2,11 @@
 
 | **Aspect**             | **Details**                                                                                              |
 |------------------------|-----------------------------------------------------------------------------------------------------------|
-| **Date**               | 23rd February 2024                                                                                        |
+| **Date**               | 23rd February 2025                                                                                        |
 | **Purpose**            | To reflect on sprint achievements, identify challenges, and find opportunities for improvement.           |
 | **Sprint Goal**        | - Initial project setup (frontend/backend)<br>- Implement user registration and login<br>- Create basic task management features |
 | **Attendees**          | All team members                                                                                          |
-| **Sprint Duration**    | 15th February 2024 - 23rd February 2024                                                                   |
+| **Sprint Duration**    | 15th February 2025 - 23rd February 2025                                                                   |
 | **Completed Items**    | - Project repositories initialized<br>- User sign-up and login functionality<br>- Task creation and listing features |
 | **Items Not Completed**| - Edit task functionality (postponed to next sprint due to API design changes)                            |
 | **What Went Well**     | - Strong collaboration between teams<br>- Effective daily stand-up meetings<br>- Quick feedback cycle on frontend UI |
