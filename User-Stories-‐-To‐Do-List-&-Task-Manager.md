@@ -1,0 +1,9 @@
+
+
+| **User Story**         | **Story**                                                                                   | **Acceptance Criteria**                                                                                                 | **Story Points** | **Priority** |
+|------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|------------------|--------------|
+| 1. User Registration   | As a new user, I want to register and create an account so I can access the task manager.   | Registration form with email, password, confirm password. Validation on all fields. Account creation and redirection to home page. | 5                | High         |
+| 10. Filter by Status   | I want to filter tasks by status (e.g., Completed, Pending) so I can manage them effectively.| Filtered tasks are displayed. An “All” option is available.                                                              | 3                | High         |
+| 11. View Task Status   | I want to be able to view task status easily.                                               | Each task has a status label visible to the user.                                                                        | 2                | Medium       |
+| 12. Set Task Progress  | I want to be able to update the progress of my tasks.                                       | Edits are saved and displayed immediately. Editable progress bar or dropdown available.                                 | 5                | High         |
+| 2. User Login          | I want to securely login to access my account and manage tasks.                             | Email and password login. Error message for incorrect credentials. Redirect to dashboard after login.                   | 3                | High         |
