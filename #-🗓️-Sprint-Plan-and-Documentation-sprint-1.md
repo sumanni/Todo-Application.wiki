@@ -1,5 +1,5 @@
 ## Epic: User Authentication and Dashboard Access  
-**Sprint Duration:** 15th February 2024 – 23rd February 2024
+**Sprint Duration:** 26th march -1st April
 
 ---
 
