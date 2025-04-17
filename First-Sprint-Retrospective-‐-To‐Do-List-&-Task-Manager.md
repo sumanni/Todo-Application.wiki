@@ -4,7 +4,7 @@
 | **Purpose**            | To reflect on sprint achievements, identify challenges, and find opportunities for improvement.           |
 | **Sprint Goal**        | - Initial project setup (frontend/backend)<br>- Implement user registration and login<br>- Create basic task management features |
 | **Attendees**          | All team members                                                                                          |
-| **Sprint Duration**    | 15th February 2025 - 23rd February 2025                                                                   |
+| **Sprint Duration**    | 26th March 2025 - 1st April 2025                                                                   |
 | **Completed Items**    | - Project repositories initialized<br>- User sign-up and login functionality<br>- Task creation and listing features |
 | **Items Not Completed**| - Edit task functionality (postponed to next sprint due to API design changes)                            |
 | **What Went Well**     | - Strong collaboration between teams<br>- Effective daily stand-up meetings<br>- Quick feedback cycle on frontend UI |
