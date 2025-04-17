@@ -26,7 +26,7 @@ The roadmap is based on detailed sprint planning and retrospectives and follows 
 ---
 
 ## 🟩 Sprint 2: Navigation, Dashboard & Error Handling  
-📅 **Duration:** 03rd march - 08 April  
+📅 **Duration:** 03rd April - 08 April  
 🎯 **Objective:** Finalize auth flow with logout and navigation; improve user experience with a dynamic dashboard and error handling.
 
 ### 🔨 Key Features
