@@ -47,7 +47,7 @@ The roadmap is based on detailed sprint planning and retrospectives and follows 
 ---
 
 ## 🟨 Sprint 3: Task Management & Productivity Features  
-📅 **Duration:** 9th march to 14 th march  
+📅 **Duration:** 9th April to 14th April 
 🎯 **Objective:** Empower users with the ability to manage tasks more efficiently through search, filtering, status tracking, and progress updates.
 
 ### 🔨 Key Features
