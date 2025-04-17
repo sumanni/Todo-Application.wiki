@@ -1,6 +1,6 @@
 | **Aspect**             | **Details**                                                                                              |
 |------------------------|-----------------------------------------------------------------------------------------------------------|
-| **Date**               | 23rd February 2025                                                                                        |
+| **Date**               | 01 April 2025                                                                                        |
 | **Purpose**            | To reflect on sprint achievements, identify challenges, and find opportunities for improvement.           |
 | **Sprint Goal**        | - Initial project setup (frontend/backend)<br>- Implement user registration and login<br>- Create basic task management features |
 | **Attendees**          | All team members                                                                                          |
