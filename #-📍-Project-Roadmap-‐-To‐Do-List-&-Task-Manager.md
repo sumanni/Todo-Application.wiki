@@ -5,7 +5,7 @@ The roadmap is based on detailed sprint planning and retrospectives and follows 
 ---
 
 ## 🟦 Sprint 1: Foundation & Authentication  
-📅 **Duration:** 15th February 2024 – 23rd February 2024  
+📅 **Duration:** 26th march -1st April  
 🎯 **Objective:** Implement secure user registration and login features to enable account-based access.
 
 ### 🔨 Key Features
@@ -26,7 +26,7 @@ The roadmap is based on detailed sprint planning and retrospectives and follows 
 ---
 
 ## 🟩 Sprint 2: Navigation, Dashboard & Error Handling  
-📅 **Duration:** 23rd February 2025 – 4th March 2025  
+📅 **Duration:** 03rd march - 08 April  
 🎯 **Objective:** Finalize auth flow with logout and navigation; improve user experience with a dynamic dashboard and error handling.
 
 ### 🔨 Key Features
@@ -47,7 +47,7 @@ The roadmap is based on detailed sprint planning and retrospectives and follows 
 ---
 
 ## 🟨 Sprint 3: Task Management & Productivity Features  
-📅 **Duration:** 5th March 2025 – 14th March 2025  
+📅 **Duration:** 9th march to 14 th march  
 🎯 **Objective:** Empower users with the ability to manage tasks more efficiently through search, filtering, status tracking, and progress updates.
 
 ### 🔨 Key Features
