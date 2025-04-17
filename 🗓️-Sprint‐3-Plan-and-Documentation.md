@@ -76,8 +76,8 @@ These additions aim to improve user efficiency and overall productivity.
 
 ## 📅 Timeline and Milestones
 
-- **5th March 2025:** Sprint Planning and Task Assignment  
-- **8th–10th March 2025:** Development Phase  
+- **8th March 2025:** Sprint Planning and Task Assignment  
+- **9th–10th March 2025:** Development Phase  
 - **11th–12th March 2025:** Testing and Bug Fixing  
 - **13th March 2025:** Deployment to Staging  
 - **14th March 2025:** Sprint Review and Retrospective
