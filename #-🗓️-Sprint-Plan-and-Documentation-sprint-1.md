@@ -77,11 +77,11 @@ To lay the foundation of the application by implementing the core user authentic
 
 ## 📅 Timeline and Milestones
 
-- **15th Feb 2024:** Sprint Planning and Setup  
-- **16th–20th Feb 2024:** Development of registration and login features  
-- **21st Feb 2024:** Testing and Integration  
-- **22nd Feb 2024:** Deployment to staging environment  
-- **23rd Feb 2024:** Sprint Review and Retrospective
+- **26th March 2025:** Sprint Planning and Setup  
+- **26th–29th March 2025:** Development of registration and login features  
+- **30th March 2025:** Testing and Integration  
+- **1st April 2025:** Deployment to staging environment  
+- **1st April 2025:** Sprint Review and Retrospective
 
 ---
 
